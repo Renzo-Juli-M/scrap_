@@ -1,0 +1,1069 @@
+{
+  "url": "https://www.gob.pe/regionpuno",
+  "dominio": "www.gob.pe",
+  "fecha_sondeo": "2026-04-16T11:33:24",
+  "paginas_escaneadas": 50,
+  "recursos": {
+    "imagenes": [
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/076/633/campaign_II_Audiencia_P%C3%BAblica_Regional_2024.png",
+        "nombre": "campaign_II_Audiencia_Pública_Regional_2024.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9346164/standard_1341543-novena.jpg",
+        "nombre": "standard_1341543-novena.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/007/473/campaign_pp_multianual_2023.png",
+        "nombre": "campaign_pp_multianual_2023.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/064/386/campaign_I_Audiencia_P%C3%BAblica_Rendici%C3%B3n_de_Cuentas_2024_Puno.png",
+        "nombre": "campaign_I_Audiencia_Pública_Rendición_de_Cuentas_2024_Puno.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/027/866/campaign_I_Audiencia_P%C3%BAblica_Rendici%C3%B3n_de_Cuentas_2023.png",
+        "nombre": "campaign_I_Audiencia_Pública_Rendición_de_Cuentas_2023.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/assets/escudo-rojo-200-f4bf73f7.png",
+        "nombre": "escudo-rojo-200-f4bf73f7.png",
+        "ext": "png",
+        "origen": "meta",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/assets/escudo_text_gobpe_bicentenario_black-b62ef1cc.svg",
+        "nombre": "escudo_text_gobpe_bicentenario_black-b62ef1cc.svg",
+        "ext": "svg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/001/048/campaign_ccr.jpg",
+        "nombre": "campaign_ccr.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/assets/escudo_text_gobpe_bicentenario_rojo_2-f0bf4122.svg",
+        "nombre": "escudo_text_gobpe_bicentenario_rojo_2-f0bf4122.svg",
+        "ext": "svg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9374208/standard_1345953-incentivos-para-conjuntos.jpg",
+        "nombre": "standard_1345953-incentivos-para-conjuntos.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9358891/standard_1342900-624718096_1345140850975354_7706892797416110525_n.jpg",
+        "nombre": "standard_1342900-624718096_1345140850975354_7706892797416110525_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9384280/standard_1346916-626654766_1350396507116455_4045732031848504330_n.jpg",
+        "nombre": "standard_1346916-626654766_1350396507116455_4045732031848504330_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/004/052/campaign_Codigo_de_etica.png",
+        "nombre": "campaign_Codigo_de_etica.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9384248/standard_1346913-zzzzzzzzzzzzzzzzzzz.jpg",
+        "nombre": "standard_1346913-zzzzzzzzzzzzzzzzzzz.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9380148/standard_1346569-627148835_1349543693868403_5677838029858095802_n.jpg",
+        "nombre": "standard_1346569-627148835_1349543693868403_5677838029858095802_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/001/049/campaign_Tapa-Revista-Gore.jpg",
+        "nombre": "campaign_Tapa-Revista-Gore.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzE3MTYxLCJwdXIiOiJibG9iX2lkIn19--ebee3e374d4e89dddae8a82498f0f310376ac467/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fbGltaXQiOltudWxsLDQ4XX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--830247c4bafe7cadca50817d8559bf1a09e3aa28/Logo%20mes%20patrio%202024.png",
+        "nombre": "Logo mes patrio 2024.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/assets/escudo_text_gobpe_bicentenario-4656b576.svg",
+        "nombre": "escudo_text_gobpe_bicentenario-4656b576.svg",
+        "ext": "svg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/037/703/campaign_II-AUDIENCIA.jpg",
+        "nombre": "campaign_II-AUDIENCIA.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9386753/standard_1347147-627678290_1350523207103785_9124249683003439958_n.jpg",
+        "nombre": "standard_1347147-627678290_1350523207103785_9124249683003439958_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/assets/escudo_rojo_bicentenario-785637cc.svg",
+        "nombre": "escudo_rojo_bicentenario-785637cc.svg",
+        "ext": "svg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9396097/standard_1347962-628038871_1351400070349432_2043328913083102247_n.jpg",
+        "nombre": "standard_1347962-628038871_1351400070349432_2043328913083102247_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/008/990/campaign_I_Audiencia_P%C3%BAblica.png",
+        "nombre": "campaign_I_Audiencia_Pública.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9354236/standard_1342331-619199279_1344097504413022_6947690143331111565_n.jpg",
+        "nombre": "standard_1342331-619199279_1344097504413022_6947690143331111565_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6899698/standard_76633-ii-audiencia-publica-2024.png",
+        "nombre": "standard_76633-ii-audiencia-publica-2024.png",
+        "ext": "png",
+        "origen": "meta",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6899698/76633-ii-audiencia-publica-2024.png",
+        "nombre": "76633-ii-audiencia-publica-2024.png",
+        "ext": "png",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/076/633/II_Audiencia_P%C3%BAblica_Regional_2024.png",
+        "nombre": "II_Audiencia_Pública_Regional_2024.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9380148/1346569-627148835_1349543693868403_5677838029858095802_n.jpg",
+        "nombre": "1346569-627148835_1349543693868403_5677838029858095802_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/images/loader.svg",
+        "nombre": "loader.svg",
+        "ext": "svg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9354236/1342331-619199279_1344097504413022_6947690143331111565_n.jpg",
+        "nombre": "1342331-619199279_1344097504413022_6947690143331111565_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/001/048/ccr.jpg",
+        "nombre": "ccr.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200989/preview_7553383-r-e-r-no-389-2025-gr-puno.jpg?v=1766537831",
+        "nombre": "preview_7553383-r-e-r-no-389-2025-gr-puno.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6999763/standard_1029158-392.jpg",
+        "nombre": "standard_1029158-392.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6596184/standard_985656-224.jpg",
+        "nombre": "standard_985656-224.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzUyNjY1LCJwdXIiOiJibG9iX2lkIn19--55781393cd97253b606a9be7d25efe2aec199e32/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fbGltaXQiOltudWxsLDQ4XX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--830247c4bafe7cadca50817d8559bf1a09e3aa28/logo_drep.png",
+        "nombre": "logo_drep.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6596521/standard_985689-230.jpg",
+        "nombre": "standard_985689-230.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6420675/standard_963745-ninos-en-ciai.jpg",
+        "nombre": "standard_963745-ninos-en-ciai.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6844275/standard_1010299-1009534-img-20240825-wa0009.jpg",
+        "nombre": "standard_1010299-1009534-img-20240825-wa0009.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6010749/standard_917045-puno.jpg",
+        "nombre": "standard_917045-puno.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjMyNTU3LCJwdXIiOiJibG9iX2lkIn19--982fd1f1085f0616d193376281bf9130ab185e43/organigrama2.png",
+        "nombre": "organigrama2.png",
+        "ext": "png",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200997/preview_7553388-r-e-r-no-392-2025-gr-puno.jpg?v=1766538250",
+        "nombre": "preview_7553388-r-e-r-no-392-2025-gr-puno.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9386753/1347147-627678290_1350523207103785_9124249683003439958_n.jpg",
+        "nombre": "1347147-627678290_1350523207103785_9124249683003439958_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/007/473/pp_multianual_2023.png",
+        "nombre": "pp_multianual_2023.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/003/876/campaign_portada-web-neutralidad.jpg",
+        "nombre": "campaign_portada-web-neutralidad.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/004/612/campaign_PROCOMPITE_2021.png",
+        "nombre": "campaign_PROCOMPITE_2021.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200990/preview_7553384-r-e-r-no-390-2025-gr-puno.jpg?v=1766537914",
+        "nombre": "preview_7553384-r-e-r-no-390-2025-gr-puno.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/064/386/I_Audiencia_P%C3%BAblica_Rendici%C3%B3n_de_Cuentas_2024_Puno.png",
+        "nombre": "I_Audiencia_Pública_Rendición_de_Cuentas_2024_Puno.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6377800/standard_64386-primera-audiencia.png",
+        "nombre": "standard_64386-primera-audiencia.png",
+        "ext": "png",
+        "origen": "meta",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6377800/64386-primera-audiencia.png",
+        "nombre": "64386-primera-audiencia.png",
+        "ext": "png",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9358891/1342900-624718096_1345140850975354_7706892797416110525_n.jpg",
+        "nombre": "1342900-624718096_1345140850975354_7706892797416110525_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/037/703/II-AUDIENCIA.jpg",
+        "nombre": "II-AUDIENCIA.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8920262/standard_1277451-fotos-para-web.jpg",
+        "nombre": "standard_1277451-fotos-para-web.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9194486/standard_1318900-fotos-para-web.jpg",
+        "nombre": "standard_1318900-fotos-para-web.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8834826/standard_1264877-fotos-para-web.jpg",
+        "nombre": "standard_1264877-fotos-para-web.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8657369/standard_1246554-fotos-para-web.jpg",
+        "nombre": "standard_1246554-fotos-para-web.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9769231/standard_1376507-fotos-para-web.jpg",
+        "nombre": "standard_1376507-fotos-para-web.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/105/027/campaign_BOT%C3%93N-WEB__2___1_.png",
+        "nombre": "campaign_BOTÓN-WEB__2___1_.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/008/023/campaign_PORTADA-WEB---TB.jpg",
+        "nombre": "campaign_PORTADA-WEB---TB.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjU1Njg3LCJwdXIiOiJibG9iX2lkIn19--f15049085643b38cefad3c2ea3706a2a580906ba/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fbGltaXQiOltudWxsLDQ4XX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--830247c4bafe7cadca50817d8559bf1a09e3aa28/loggo%20red.png",
+        "nombre": "loggo red.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9589524/standard_1364528-fotos-para-web.jpg",
+        "nombre": "standard_1364528-fotos-para-web.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/056/242/campaign_Especial_web_ERH.png",
+        "nombre": "campaign_Especial_web_ERH.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/009/617/campaign_BOT%C3%93N-WEB---ANEMIA.png",
+        "nombre": "campaign_BOTÓN-WEB---ANEMIA.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/043/137/campaign_Especial_web__1_.png",
+        "nombre": "campaign_Especial_web__1_.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/068/815/campaign_PORTADA-WEB---RI%C3%91%C3%93N.jpg",
+        "nombre": "campaign_PORTADA-WEB---RIÑÓN.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8692899/standard_1250484-fotos-para-web.jpg",
+        "nombre": "standard_1250484-fotos-para-web.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9676689/standard_1370029-fotos-para-web.png",
+        "nombre": "standard_1370029-fotos-para-web.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9388402/standard_1347318-fotos-para-web.png",
+        "nombre": "standard_1347318-fotos-para-web.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/007/959/campaign_BOT%C3%93N-WEB_-LLUVIAS.png",
+        "nombre": "campaign_BOTÓN-WEB_-LLUVIAS.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/039/484/campaign_PORTADA-WEB---PEA%282%29.jpg",
+        "nombre": "campaign_PORTADA-WEB---PEA(2).jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/001/490/campaign_planificaci%C3%B3n_familiar.jpg",
+        "nombre": "campaign_planificación_familiar.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9346164/1341543-novena.jpg",
+        "nombre": "1341543-novena.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200984/preview_7553381-r-e-r-no-388-2025-gr-puno.jpg?v=1766537764",
+        "nombre": "preview_7553381-r-e-r-no-388-2025-gr-puno.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/004/052/Codigo_de_etica.png",
+        "nombre": "Codigo_de_etica.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/008/990/I_Audiencia_P%C3%BAblica.png",
+        "nombre": "I_Audiencia_Pública.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9374208/1345953-incentivos-para-conjuntos.jpg",
+        "nombre": "1345953-incentivos-para-conjuntos.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9342605/standard_1340940-clausura-expopuno-lima.jpg",
+        "nombre": "standard_1340940-clausura-expopuno-lima.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9342571/standard_1340936-aarte-en-expo-puno-lima.jpg",
+        "nombre": "standard_1340936-aarte-en-expo-puno-lima.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9228345/standard_1324397-608279707_1321315040024602_2135944125320901947_n.jpg",
+        "nombre": "standard_1324397-608279707_1321315040024602_2135944125320901947_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9327690/standard_1338790-una-puno.jpg",
+        "nombre": "standard_1338790-una-puno.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9257079/standard_1329057-611687113_1327376466085126_1018622872342102185_n-1.jpg",
+        "nombre": "standard_1329057-611687113_1327376466085126_1018622872342102185_n-1.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9257165/standard_1329068-612423662_1326809782808461_3730759966935244550_n.jpg",
+        "nombre": "standard_1329068-612423662_1326809782808461_3730759966935244550_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9295657/standard_1334074-615322490_1333942328761873_8086998596708082145_n.jpg",
+        "nombre": "standard_1334074-615322490_1333942328761873_8086998596708082145_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9231445/standard_1324611-605633411_1322017859954320_569534609532323570_n.jpg",
+        "nombre": "standard_1324611-605633411_1322017859954320_569534609532323570_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9189929/standard_1318338-603047561_1313275334161906_1536107258957713816_n.jpg",
+        "nombre": "standard_1318338-603047561_1313275334161906_1536107258957713816_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9342521/standard_1340931-expopuno-lima-23-de-ene.jpg",
+        "nombre": "standard_1340931-expopuno-lima-23-de-ene.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9216736/standard_1322938-605138618_1320524946770278_4216698284911135579_n-1.jpg",
+        "nombre": "standard_1322938-605138618_1320524946770278_4216698284911135579_n-1.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9196508/standard_1319084-605541282_1316080323881407_5322337491439724522_n-1.jpg",
+        "nombre": "standard_1319084-605541282_1316080323881407_5322337491439724522_n-1.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9178617/standard_1316346-600251276_1313060254183414_1447453698510132522_n.jpg",
+        "nombre": "standard_1316346-600251276_1313060254183414_1447453698510132522_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9239141/standard_1327714-608065614_1322820666540706_3650905556096726101_n.jpg",
+        "nombre": "standard_1327714-608065614_1322820666540706_3650905556096726101_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9342457/standard_1340922-inauguracion-expo-lima.jpg",
+        "nombre": "standard_1340922-inauguracion-expo-lima.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9327665/standard_1338787-619598325_1337941281695311_7614261706709426233_n.jpg",
+        "nombre": "standard_1338787-619598325_1337941281695311_7614261706709426233_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9396097/1347962-628038871_1351400070349432_2043328913083102247_n.jpg",
+        "nombre": "1347962-628038871_1351400070349432_2043328913083102247_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9384280/1346916-626654766_1350396507116455_4045732031848504330_n.jpg",
+        "nombre": "1346916-626654766_1350396507116455_4045732031848504330_n.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8889026/standard_1274546-convenio-1.jpg",
+        "nombre": "standard_1274546-convenio-1.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8889107/standard_1274555-chocco-1.jpg",
+        "nombre": "standard_1274555-chocco-1.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8888980/standard_1274544-desfile-1.jpg",
+        "nombre": "standard_1274544-desfile-1.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9676170/standard_1369996-_dsc8501.jpg",
+        "nombre": "standard_1369996-_dsc8501.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjg0NDIwLCJwdXIiOiJibG9iX2lkIn19--b0476413c82452a9617f534176089aeb670f75ce/organigrama.jpeg",
+        "nombre": "organigrama.jpeg",
+        "ext": "jpeg",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjc2MjQ1LCJwdXIiOiJibG9iX2lkIn19--1a6b3a81d7675368ae33852773dd0177dba1fa73/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fbGltaXQiOltudWxsLDQ4XX0sInB1ciI6InZhcmlhdGlvbiJ9fQ==--830247c4bafe7cadca50817d8559bf1a09e3aa28/logo-drtcp.png",
+        "nombre": "logo-drtcp.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8851718/standard_1268543-sutran-3.jpg",
+        "nombre": "standard_1268543-sutran-3.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9676242/standard_1369999-img-20260319-wa0080.jpg",
+        "nombre": "standard_1369999-img-20260319-wa0080.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8889088/standard_1274552-capacitacion-1.jpg",
+        "nombre": "standard_1274552-capacitacion-1.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8889063/standard_1274550-capacitacion-1.png",
+        "nombre": "standard_1274550-capacitacion-1.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8851744/standard_1268548-asfalto-1.png",
+        "nombre": "standard_1268548-asfalto-1.png",
+        "ext": "png",
+        "origen": "img",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/campaign/photo/000/001/049/Tapa-Revista-Gore.jpg",
+        "nombre": "Tapa-Revista-Gore.jpg",
+        "ext": "jpg",
+        "origen": "img",
+        "tamaño": null
+      }
+    ],
+    "pdf": [
+      {
+        "url": "https://www.regionpuno.gob.pe/descargas/planes/2021/pdrc/Relacion%20de%20fechas%20II%20Taller%20Participativo%20Virtual%20PDRC%20al%202030.pdf",
+        "nombre": "Relacion de fechas II Taller Participativo Virtual PDRC al 2030.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.regionpuno.gob.pe/wp-content/uploads/2021/04/LeyCodigoEtica.pdf",
+        "nombre": "LeyCodigoEtica.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc1MTQsInB1ciI6ImJsb2JfaWQifX0=--9892802b71e6e3686007218af94735e7dd856729/Organigrama_2018.pdf",
+        "nombre": "Organigrama_2018.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.regionpuno.gob.pe/descargas/decretoregional/2024/Decreto%20Regional%20Nro.%20006-2024-GR-GR%20PUNO.pdf",
+        "nombre": "Decreto Regional Nro. 006-2024-GR-GR PUNO.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/3003186/ACUERDO%20REGIONAL%20Nro.%20062-2022-GRP-CRP.pdf.pdf",
+        "nombre": "ACUERDO REGIONAL Nro. 062-2022-GRP-CRP.pdf.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/4050009/ACUERDO%20REGIONAL%20Nro.%20345-2022-GRP-CRP.pdf.pdf",
+        "nombre": "ACUERDO REGIONAL Nro. 345-2022-GRP-CRP.pdf.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200989/7553383-r-e-r-no-389-2025-gr-puno.pdf?v=1766537831",
+        "nombre": "7553383-r-e-r-no-389-2025-gr-puno.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200997/7553388-r-e-r-no-392-2025-gr-puno.pdf?v=1766538250",
+        "nombre": "7553388-r-e-r-no-392-2025-gr-puno.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/2804273/Convocatoria%20Presupuesto%20Participativo%202023%20BR.pdf.pdf",
+        "nombre": "Convocatoria Presupuesto Participativo 2023 BR.pdf.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200990/7553384-r-e-r-no-390-2025-gr-puno.pdf?v=1766537914",
+        "nombre": "7553384-r-e-r-no-390-2025-gr-puno.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://www.gob.pe/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MjQ0NDAyLCJwdXIiOiJibG9iX2lkIn19--2d5b7d658976f96ed21eaf5f39acc9c5f0443d9d/ORGANIGRAMA_RISCHUCUITO.pdf",
+        "nombre": "ORGANIGRAMA_RISCHUCUITO.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/1015785/adendas_idg0920200716-20664-1mvbf7.pdf",
+        "nombre": "adendas_idg0920200716-20664-1mvbf7.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/2061517/Cuarto%20CAD%20periodo%20julio-agosto%202021%20y%20Ficha%20T%C3%A9cnica.pdf.pdf",
+        "nombre": "Cuarto CAD periodo julio-agosto 2021 y Ficha Técnica.pdf.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9200984/7553381-r-e-r-no-388-2025-gr-puno.pdf?v=1766537764",
+        "nombre": "7553381-r-e-r-no-388-2025-gr-puno.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/5395119/4825812-convenio-especifico-de-contribucion-interinstitucional-entre-en-archivo-regional-puno-y-radio-onda-azul.pdf",
+        "nombre": "4825812-convenio-especifico-de-contribucion-interinstitucional-entre-en-archivo-regional-puno-y-radio-onda-azul.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/5439966/4859435-informe-de-verificacion-del-cumplimiento-del-sexto-cad-en-el-marco-del-fed-y-logros-de-resultados-sociales-tramo-compromisos-de-gestion-enero-junio-2023-y-tramo-metas-de-cobertura.pdf",
+        "nombre": "4859435-informe-de-verificacion-del-cumplimiento-del-sexto-cad-en-el-marco-del-fed-y-logros-de-resultados-sociales-tramo-compromisos-de-gestion-enero-junio-2023-y-tramo-metas-de-cobertura.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/1490498/Tercer%20Convenio%20de%20Asignacion%20por%20Desempe%C3%B1o.pdf.pdf",
+        "nombre": "Tercer Convenio de Asignacion por Desempeño.pdf.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/5440081/4859534-covenio-n-07-2023-midis-cad-fed.pdf",
+        "nombre": "4859534-covenio-n-07-2023-midis-cad-fed.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230031/7574718-acuerdo-regional-n-187-2025-grp-crp.pdf",
+        "nombre": "7574718-acuerdo-regional-n-187-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229588/7574415-acuerdo-regional-n-176-2025-grp-crp.pdf",
+        "nombre": "7574415-acuerdo-regional-n-176-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230798/7575229-acuerdo-regional-n-195-2025-grp-crp.pdf",
+        "nombre": "7575229-acuerdo-regional-n-195-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9255029/7595249-acuerdo-regional-n-198-2025-grp-crp.pdf",
+        "nombre": "7595249-acuerdo-regional-n-198-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230456/7575002-acuerdo-regional-n-190-2025-grp-crp.pdf",
+        "nombre": "7575002-acuerdo-regional-n-190-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9254706/7594882-acuerdo-regional-n-196-2025-grp-crp.pdf",
+        "nombre": "7594882-acuerdo-regional-n-196-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229909/7574642-acuerdo-regional-n-185-2025-grp-crp.pdf",
+        "nombre": "7574642-acuerdo-regional-n-185-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230485/7575022-acuerdo-regional-n-191-2025-grp-crp.pdf",
+        "nombre": "7575022-acuerdo-regional-n-191-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230115/7574772-acuerdo-regional-n-189-2025-grp-crp.pdf",
+        "nombre": "7574772-acuerdo-regional-n-189-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229702/7574498-acuerdo-regional-n-181-2025-grp-crp.pdf",
+        "nombre": "7574498-acuerdo-regional-n-181-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229967/7574680-acuerdo-regional-n-186-2025-grp-crp.pdf",
+        "nombre": "7574680-acuerdo-regional-n-186-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229684/7574486-acuerdo-regional-n-180-2025-grp-crp.pdf",
+        "nombre": "7574486-acuerdo-regional-n-180-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230067/7574748-acuerdo-regional-n-188-2025-grp-crp.pdf",
+        "nombre": "7574748-acuerdo-regional-n-188-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229609/7574427-acuerdo-regional-n-177-2025-grp-crp.pdf",
+        "nombre": "7574427-acuerdo-regional-n-177-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229652/7574463-acuerdo-regional-n-179-2025-grp-crp.pdf",
+        "nombre": "7574463-acuerdo-regional-n-179-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229835/7574590-acuerdo-regional-n-183-2025-grp-crp.pdf",
+        "nombre": "7574590-acuerdo-regional-n-183-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230738/7575182-acuerdo-regional-n-193-2025-grp-crp.pdf",
+        "nombre": "7575182-acuerdo-regional-n-193-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229629/7574444-acuerdo-regional-n-178-2025-grp-crp.pdf",
+        "nombre": "7574444-acuerdo-regional-n-178-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229720/7574514-acuerdo-regional-n-182-2025-grp-crp.pdf",
+        "nombre": "7574514-acuerdo-regional-n-182-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9229886/7574624-acuerdo-regional-n-184-2025-grp-crp.pdf",
+        "nombre": "7574624-acuerdo-regional-n-184-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9255167/7595314-acuerdo-regional-n-200-2025-grp-crp.pdf",
+        "nombre": "7595314-acuerdo-regional-n-200-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230506/7575030-acuerdo-regional-n-192-2025-grp-crp.pdf",
+        "nombre": "7575030-acuerdo-regional-n-192-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9255084/7595258-acuerdo-regional-n-199-2025-grp-crp.pdf",
+        "nombre": "7595258-acuerdo-regional-n-199-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9230776/7575210-acuerdo-regional-n-194-2025-grp-crp.pdf",
+        "nombre": "7575210-acuerdo-regional-n-194-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/9254715/7594890-acuerdo-regional-n-197-2025-grp-crp.pdf",
+        "nombre": "7594890-acuerdo-regional-n-197-2025-grp-crp.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/6267989/5513588-r-g-g-r-nro-091-2023-ggr-gr-puno.pdf",
+        "nombre": "5513588-r-g-g-r-nro-091-2023-ggr-gr-puno.pdf",
+        "ext": "pdf",
+        "origen": "link",
+        "tamaño": null
+      }
+    ],
+    "excel": [],
+    "zip": [],
+    "word": [
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/3811991/FORMULARIO%20AIP.docx.docx",
+        "nombre": "FORMULARIO AIP.docx.docx",
+        "ext": "docx",
+        "origen": "link",
+        "tamaño": null
+      }
+    ],
+    "audio": [],
+    "video": [],
+    "otros": []
+  }
+}

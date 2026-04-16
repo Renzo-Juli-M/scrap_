@@ -1,95 +1,114 @@
-# =============================================================
-#  utils.py — Utilidades transversales
-# =============================================================
+#!/usr/bin/env python3
+# ═══════════════════════════════════════════════════════════════
+#  utils.py — Utilidades: Logger, URLs, nombres de archivo
+# ═══════════════════════════════════════════════════════════════
 
-import os
 import re
-import sys
-from datetime import datetime
-from urllib.parse import urlparse, urljoin, urlunparse
+import os
+from urllib.parse import urljoin, urlparse, unquote
+
+# ── Códigos ANSI de color ──────────────────────────────────────
+GREEN  = "\033[92m"
+YELLOW = "\033[93m"
+RED    = "\033[91m"
+BLUE   = "\033[94m"
+CYAN   = "\033[96m"
+GRAY   = "\033[90m"
+RESET  = "\033[0m"
+BOLD   = "\033[1m"
 
 
-# ═══════════════════════════════════════════════════════════════
-#  LOGGER CON COLORES ANSI
-# ═══════════════════════════════════════════════════════════════
 class Logger:
-    """Logger colorido para la terminal."""
-
-    RESET  = "\033[0m"
-    BOLD   = "\033[1m"
-    GREEN  = "\033[92m"
-    BLUE   = "\033[94m"
-    YELLOW = "\033[93m"
-    RED    = "\033[91m"
-    CYAN   = "\033[96m"
-    GRAY   = "\033[90m"
-
-    def _ts(self):
-        return f"{self.GRAY}{datetime.now().strftime('%H:%M:%S')}{self.RESET}"
-
-    def info(self, msg: str):
-        print(f"{self._ts()} {self.BLUE}[INFO]{self.RESET}  {msg}")
+    """Logger simple con colores ANSI para la consola."""
 
     def ok(self, msg: str):
-        print(f"{self._ts()} {self.GREEN}[ OK ]{self.RESET}  {msg}")
+        print(f"{GREEN}  [✓] {msg}{RESET}")
 
     def warn(self, msg: str):
-        print(f"{self._ts()} {self.YELLOW}[WARN]{self.RESET}  {msg}", file=sys.stderr)
+        print(f"{YELLOW}  [!] {msg}{RESET}")
 
     def error(self, msg: str):
-        print(f"{self._ts()} {self.RED}[ERR ]{self.RESET}  {msg}", file=sys.stderr)
+        print(f"{RED}  [✗] {msg}{RESET}")
+
+    def info(self, msg: str):
+        print(f"{BLUE}  [i] {msg}{RESET}")
 
     def skip(self, msg: str):
-        print(f"{self._ts()} {self.GRAY}[SKIP]{self.RESET}  {msg}")
+        print(f"{GRAY}  [-] {msg}{RESET}")
 
-    def dl(self, msg: str):
-        print(f"{self._ts()} {self.CYAN}[ DL ]{self.RESET}  {msg}")
-
-
-# ═══════════════════════════════════════════════════════════════
-#  URL UTILS
-# ═══════════════════════════════════════════════════════════════
-def normalizar_url(url: str, base: str = "") -> str | None:
-    """Convierte URLs relativas en absolutas y limpia parámetros."""
-    if not url or url.startswith(("data:", "javascript:", "#", "mailto:")):
-        return None
-    if url.startswith("//"):
-        url = "https:" + url
-    if not url.startswith("http") and base:
-        url = urljoin(base, url)
-    if not url.startswith("http"):
-        return None
-    # Eliminar fragmentos
-    parsed = urlparse(url)
-    return urlunparse(parsed._replace(fragment=""))
+    def section(self, titulo: str):
+        print(f"\n{BOLD}{CYAN}{'═'*55}{RESET}")
+        print(f"{BOLD}{CYAN}  {titulo}{RESET}")
+        print(f"{BOLD}{CYAN}{'═'*55}{RESET}")
 
 
-def dominio_de(url: str) -> str:
+def normalizar_url(url: str, base: str) -> str:
+    """
+    Convierte URL relativa en absoluta y normaliza.
+    Nunca lanza excepciones; devuelve '' si la URL no es válida.
+    """
+    try:
+        if not url or not isinstance(url, str):
+            return ""
+        url = url.strip()
+        if not url:
+            return ""
+        if url.startswith(("data:", "javascript:", "mailto:", "tel:", "#")):
+            return ""
+        full = urljoin(base, url)
+        parsed = urlparse(full)
+        if parsed.scheme not in ("http", "https"):
+            return ""
+        return parsed._replace(fragment="").geturl()
+    except Exception:
+        return ""
+
+
+def ext_de_url(url: str) -> str:
+    """
+    Extrae la extensión de una URL (sin punto, en minúsculas).
+    Nunca lanza excepciones; devuelve '' si no hay extensión.
+    """
+    try:
+        if not url or not isinstance(url, str):
+            return ""
+        ruta = urlparse(url).path
+        nombre = ruta.split("/")[-1].split("?")[0]
+        if "." in nombre:
+            ext = nombre.rsplit(".", 1)[-1].lower()
+            return ext if len(ext) <= 10 else ""
+        return ""
+    except Exception:
+        return ""
+
+
+def limpiar_nombre_archivo(nombre: str) -> str:
+    """
+    Limpia un nombre de archivo eliminando caracteres inválidos.
+    """
+    nombre = unquote(nombre)
+    nombre = re.sub(r'[\\/:*?"<>|]', "_", nombre)
+    nombre = " ".join(nombre.split())
+    return nombre[:200] if nombre else "sin_nombre"
+
+
+def dominio_de_url(url: str) -> str:
     """Extrae el dominio limpio de una URL."""
-    parsed = urlparse(url)
-    dominio = parsed.netloc.lower()
-    return re.sub(r"^www\.", "", dominio)
+    return urlparse(url).netloc.replace("www.", "")
 
 
-def limpiar_nombre(texto: str) -> str:
-    """Limpia un string para usarlo como nombre de archivo."""
-    texto = re.sub(r'[\\/:*?"<>|]', "_", texto)
-    texto = re.sub(r'\s+', " ", texto).strip()
-    return texto[:200]  # max 200 caracteres
+def crear_carpetas(*rutas: str):
+    """Crea múltiples carpetas si no existen."""
+    for ruta in rutas:
+        os.makedirs(ruta, exist_ok=True)
 
 
-def nombre_desde_url(url: str) -> str:
-    """Obtiene nombre de archivo desde URL."""
-    path = urlparse(url).path
-    nombre = os.path.basename(path)
-    if not nombre or "." not in nombre:
-        nombre = "recurso_" + str(hash(url) % 100000)
-    return limpiar_nombre(nombre)
-
-
-def formatear_bytes(n: int) -> str:
-    """Formatea bytes en forma legible."""
-    for unit in ("B", "KB", "MB", "GB"):
-        if n < 1024: return f"{n:.1f} {unit}"
-        n /= 1024
-    return f"{n:.1f} TB"
+def formato_bytes(n: int) -> str:
+    """Convierte bytes a string legible (KB, MB, GB)."""
+    if n < 1024:
+        return f"{n} B"
+    elif n < 1024**2:
+        return f"{n/1024:.1f} KB"
+    elif n < 1024**3:
+        return f"{n/1024**2:.2f} MB"
+    return f"{n/1024**3:.2f} GB"
